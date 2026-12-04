@@ -1,0 +1,22 @@
+{
+  "name": "opencode-voice-input",
+  "version": "0.1.0",
+  "description": "Dictate prompts in the OpenCode TUI: live transcript while you speak, Enter to send, Esc to edit.",
+  "type": "module",
+  "exports": {
+    "./tui": "./src/tui.tsx"
+  },
+  "files": ["src", "native/macos/main.swift", "native/macos/Info.plist", "native/macos/build.sh", "README.md"],
+  "scripts": {
+    "test": "bun test test/unit",
+    "typecheck": "zsh test/typecheck.sh",
+    "build:macos": "zsh native/macos/build.sh"
+  },
+  "peerDependencies": {
+    "@opencode/plugin": "*",
+    "@opentui/core": ">=0.8.0",
+    "@opentui/solid": ">=0.8.0",
+    "solid-js": ">=1.9.0"
+  },
+  "keywords": ["opencode", "opencode-plugin", "voice", "dictation", "speech-to-text"]
+}

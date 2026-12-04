@@ -1,0 +1,5 @@
+native/macos/voice-stream
+native/macos/voice-stream.tmp
+node_modules/
+.DS_Store
+__pycache__/
